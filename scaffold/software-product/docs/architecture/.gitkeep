@@ -1,0 +1,2 @@
+# overview.md ← project-level 設計(how)。用 kit 的 ARCH 模板(待抽)。含 invariants 段。
+# adr/        ← 架構決策記錄。0001 確立 ADR 機制本身,之後每個難逆轉決策記一筆。

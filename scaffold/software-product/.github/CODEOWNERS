@@ -1,0 +1,5 @@
+# CODEOWNERS — review gate + AI guardrail
+# 保護核心:改這些需指定 reviewer
+/src/domain/        @architect
+/db/migrations/     @architect
+/docs/architecture/ @architect

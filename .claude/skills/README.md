@@ -35,6 +35,25 @@ also drops these into `.claude/agents/` so the skill actually runs:
 `thoughts-analyzer`, `web-search-researcher`. (The skill also mentions `linear-*` agents;
 those are Linear-specific and not shipped upstream — skip unless you use Linear.)
 
+## Cross-runtime use (Codex / Gemini)
+
+`research-codebase` is now **portable** — its `SKILL.md` speaks in platform-neutral actions and inlines its sub-agent roles, so it runs on Claude Code, Codex, and Gemini CLI from a single file.
+
+Claude Code auto-discovers it here in `.claude/skills/`. Codex and Gemini only read **user-level** skill directories, so install it there:
+
+```bash
+# Shared cross-runtime dir (read by both Codex and Gemini)
+mkdir -p ~/.agents/skills
+cp -R .claude/skills/research-codebase ~/.agents/skills/
+```
+
+Per-runtime notes:
+- **Codex**: enable multi-agent support in `~/.codex/config.toml` (`[features]\nmulti_agent = true`) so the skill can dispatch parallel sub-agents.
+- **Gemini CLI**: parallel dispatch works out of the box; no flag needed.
+- The skill's `thoughts/` and `humanlayer thoughts sync` steps are optional and no-op when that infrastructure is absent (it falls back to a plain `research/` directory).
+
+`init-project.sh --with-cross-runtime-skills` automates this copy for a freshly generated repo.
+
 ## Sources
 
 - `research-codebase` + its agents — [humanlayer/humanlayer](https://github.com/humanlayer/humanlayer)

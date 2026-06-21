@@ -1,0 +1,7 @@
+# 依賴、建置產物、本地設定
+node_modules/
+.env
+*.local
+dist/
+__pycache__/
+.claude/settings.local.json

@@ -1,0 +1,8 @@
+# src/ — 內部分層待定
+#
+# 本目錄的內部結構(分層 / 模組切法)不預設,由 ARCH 決定:
+#   見 docs/architecture/overview.md;定案後另開一條 ADR 記錄選了什麼。
+# 為何空著:見 docs/architecture/adr/0001-defer-src-layering-to-arch.md
+#
+# 別預先鋪 domain/ application/ infrastructure/ ... 空殼
+# ——那是「希望變成什麼」,違反 STRUCTURE.md 原則 #2。

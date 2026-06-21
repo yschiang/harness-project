@@ -1,0 +1,7 @@
+# prd.md   ← 用 kit 的 templates/docs/prd.template.md 填(進入點,what/why)
+#
+# roadmap:預設不獨立成檔——折在 prd.md 的 §7 Roadmap / Priorities。
+#   只有當排程複雜到 PRD §7 裝不下(跨多季 / 強依賴圖 / 明確日期里程碑)
+#   才抽出獨立 roadmap.md(見 STRUCTURE「觸發才長」表)。
+#   理由:roadmap 與 PRD 同人(Architect+Product)、同階段(1)、同心智產出;
+#         獨立空殼會製造雙真相 + 早建空殼(同 ADR-0001 原則)。

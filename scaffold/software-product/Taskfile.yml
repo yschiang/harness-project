@@ -1,0 +1,11 @@
+# Taskfile — 命令集中地(AI 與人共用入口)
+version: '3'
+tasks:
+  dev:
+    desc: 啟動開發環境
+  test:
+    desc: 跑測試
+  build:
+    desc: 建置
+  migrate:
+    desc: 跑 DB migration
